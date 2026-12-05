@@ -1,0 +1,13 @@
+[
+{"type":"header","version":"5.2.1","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"db_sppg_sleman"},
+{"type":"table","name":"sppg","database":"db_sppg_sleman","data":
+[
+{"id":"1","latitude":"-7.7108880","longitude":"110.4320180","nama_sppg":"SPPG Sleman Ngaglik Sukoharjo","kecamatan":"Ngaglik","kabupaten":"Sleman"},
+{"id":"2","latitude":"-7.7614470","longitude":"110.3474870","nama_sppg":"SPPG Sleman Gamping Trihanggo 4","kecamatan":"Gamping","kabupaten":"Sleman"},
+{"id":"3","latitude":"-7.7053050","longitude":"110.4261428","nama_sppg":"SPPG Sleman Ngaglik Sukoharjo 3","kecamatan":"Ngaglik","kabupaten":"Sleman"},
+{"id":"4","latitude":"-7.8098120","longitude":"110.4718100","nama_sppg":"SPPG Sleman Berbah Jogotirto","kecamatan":"Berbah","kabupaten":"Sleman"},
+{"id":"5","latitude":"-7.7931020","longitude":"110.3247910","nama_sppg":"SPPG Sleman Gamping Ambarketawang","kecamatan":"bebas","kabupaten":"Sleman"}
+]
+}
+]
